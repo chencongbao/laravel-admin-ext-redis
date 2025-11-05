@@ -1,0 +1,35 @@
+{
+    "name": "chencongbao/laravel-admin-ext-redis",
+    "description": "Redis manager for laravel-admin",
+    "type": "library",
+    "keywords": ["laravel-admin", "redis", "manager"],
+    "homepage": "https://github.com/chencongbao/laravel-admin-ext-redis",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "bob",
+            "email": "lhaiccb@126.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.0.0",
+        "predis/predis": "~1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "~6.0",
+        "laravel/laravel": "~5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Encore\\Admin\\RedisManager\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Encore\\Admin\\RedisManager\\RedisManagerServiceProvider"
+            ]
+
+        }
+    }
+}
